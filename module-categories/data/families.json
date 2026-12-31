@@ -1,0 +1,148 @@
+{
+  "edition": "2026-12-31",
+  "scope": "Indecomposable exact left module categories over Rep(u_q(sl_2)) up to module equivalence. Left comodule algebras and u_q-Morita equivalence.",
+  "conditions": "The ground field is algebraically closed of characteristic zero. Fix one primitive N-th root q of odd order N > 1. Compare only at the same N and q. The symbol r is a positive integer and the other parameters are scalars in the field.",
+  "normalization": "E_tilde=(q-q^(-1)) K^(-1) E. D_0(T,c)=2, D_1(T,c)=T, D_m(T,c)=T D_(m-1)(T,c)-c D_(m-2)(T,c).",
+  "reference": "D. Nakamura, T. Shibata and K. Shimizu, arXiv:2503.21265v2, section 5.6 and Theorem 5.29, pp. 38-39. For A4 see (5.17), p. 35 and Remark 5.28, p. 38.",
+  "url": "https://arxiv.org/abs/2503.21265",
+  "different_families": "Inequivalent at fixed q.",
+  "families": [
+    {
+      "family": "A0",
+      "name": "Group-like generator",
+      "parameters": [
+        "r"
+      ],
+      "algebra_dimension": "r",
+      "coaction": {
+        "G": "K^(N/r) tensor G"
+      },
+      "link": "https://mathshibata.github.io/module-categories/a0/",
+      "admissible": [
+        "r divides N"
+      ],
+      "relations": [
+        "G^r = 1"
+      ],
+      "generators": [
+        "G"
+      ],
+      "equivalence": "r'=r"
+    },
+    {
+      "family": "A1",
+      "name": "The E direction",
+      "parameters": [
+        "r",
+        "xi"
+      ],
+      "algebra_dimension": "rN",
+      "coaction": {
+        "G": "K^(N/r) tensor G",
+        "X": "E_tilde tensor 1 + K^(-1) tensor X"
+      },
+      "link": "https://mathshibata.github.io/module-categories/a1/",
+      "admissible": [
+        "r divides N",
+        "r > 1"
+      ],
+      "relations": [
+        "G^r = 1",
+        "X^N = xi",
+        "G X = q^(2N/r) X G"
+      ],
+      "generators": [
+        "G",
+        "X"
+      ],
+      "equivalence": "r'=r, xi'=xi"
+    },
+    {
+      "family": "A2",
+      "name": "The F direction",
+      "parameters": [
+        "r",
+        "zeta"
+      ],
+      "algebra_dimension": "rN",
+      "coaction": {
+        "G": "K^(N/r) tensor G",
+        "Y": "F tensor 1 + K^(-1) tensor Y"
+      },
+      "link": "https://mathshibata.github.io/module-categories/a2/",
+      "admissible": [
+        "r divides N",
+        "r > 1"
+      ],
+      "relations": [
+        "G^r = 1",
+        "Y^N = zeta",
+        "G Y = q^(-2N/r) Y G"
+      ],
+      "generators": [
+        "G",
+        "Y"
+      ],
+      "equivalence": "r'=r, zeta'=zeta"
+    },
+    {
+      "family": "A3",
+      "name": "Both root directions",
+      "parameters": [
+        "r",
+        "xi",
+        "zeta",
+        "eta"
+      ],
+      "algebra_dimension": "rN²",
+      "coaction": {
+        "G": "K^(N/r) tensor G",
+        "X": "E_tilde tensor 1 + K^(-1) tensor X",
+        "Y": "F tensor 1 + K^(-1) tensor Y"
+      },
+      "link": "https://mathshibata.github.io/module-categories/a3/",
+      "admissible": [
+        "r divides N",
+        "eta = 0 when r < N"
+      ],
+      "relations": [
+        "G^r = 1",
+        "X^N = xi",
+        "Y^N = zeta",
+        "G X = q^(2N/r) X G",
+        "G Y = q^(-2N/r) Y G",
+        "X Y - q^2 Y X = 1 - eta G^(-2)"
+      ],
+      "generators": [
+        "G",
+        "X",
+        "Y"
+      ],
+      "equivalence": "r'=r, xi'=xi, zeta'=zeta, eta'=q^(2j) eta for some integer j"
+    },
+    {
+      "family": "A4",
+      "name": "A single linear combination",
+      "parameters": [
+        "alpha",
+        "beta",
+        "xi"
+      ],
+      "algebra_dimension": "N",
+      "coaction": {
+        "W": "(alpha E_tilde + beta F) tensor 1 + K^(-1) tensor W"
+      },
+      "link": "https://mathshibata.github.io/module-categories/a4/",
+      "admissible": [
+        "(alpha,beta) != (0,0)"
+      ],
+      "relations": [
+        "D_N(W,alpha beta/(1-q^2)) = xi"
+      ],
+      "generators": [
+        "W"
+      ],
+      "equivalence": "(alpha',beta',xi')=(t q^(2j) alpha, t q^(-2j) beta, t^N xi) for some nonzero scalar t and some integer j"
+    }
+  ]
+}
